@@ -15,7 +15,7 @@ Paramaters marked with ```*``` are required.
 ### GET
 | Endpoint | Purpose |
 |----------|---------|
-|```/api/assessments-events```|Fetches all assessment events | 
+|```/api/assessments/events```|Fetches all assessment events | 
 
 ### POST 
 | Endpoint | Purpose | Body |
